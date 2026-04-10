@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./script.js"></script>
+    <title>Gestor de tareas</title>
+  </head>
+  <body>
+    <header>
+      <h1>Gestor de tareas</h1>
+      <div class="header-links">
+        <button id="new">Nueva tarea +</button>
+        <button id="set-completed">Completar</button>
+        <button id="set-pending">Pendiente</button>
+        <button id="del">Borrar tarea -</button>
+      </div>
+    </header>
+    <section class="tasks">
+      <nav>
+        <button id="completed">
+          <img id="folder" src="./images/Folder-icon.png" />Tareas completadas
+        </button>
+        <button id="notCompleted">
+          <img id="folder" src="./images/Folder-icon.png" />Tareas pendientes
+        </button>
+        <button id="deleted">
+          <img id="folder" src="./images/Folder-icon.png" />Tareas eliminadas
+        </button>
+      </nav>
+      <section class="completedTasks">
+        <h2>Tareas:</h2>
+        <ul>
+        </ul>
+      </section>
+    </section>
+  </body>
+</html>
